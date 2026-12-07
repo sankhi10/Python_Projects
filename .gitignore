@@ -1,1 +1,8 @@
 
+logs/
+reports/
+traces/
+videos/
+.env
+__pycache__
+screenshots/
