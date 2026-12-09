@@ -14,12 +14,28 @@ class BasePage:
 
 
     def navigate(self, url: str):
-        self.page.goto(url, timeout=self.timeout, wait_until='domcontentloaded')
+        self.page.goto(url, wait_until='domcontentloaded')
 
 
-    def wait_for_element(self, locator, state):
+    def click():
+        pass
+
+    def check():
+        pass
+
+    def uncheck():
+        pass
+
+    def fill():
+        pass
+
+    def select_options():
+        pass
+
+
+    def wait_for_element(self, locator, state, timeout: Optional[int] = None):
         element = self._get_element(locator)
-        element.wait_for(state=state)
+        element.wait_for(state=state, timeout=timeout)
         
 
     
