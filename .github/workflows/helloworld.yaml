@@ -1,0 +1,11 @@
+
+name: say-hello-to-outer-world
+on:
+  workflow_dispatch
+jobs:
+  job-1:
+  runs-on: ubuntu-24.04
+  needs:
+  steps:
+    - run: echo "Hello World"
+    - run: echo "My First Github action YAML"
