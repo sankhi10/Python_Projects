@@ -2,7 +2,7 @@
 name: multi-job-multi-script
 
 on:
-  workflow-dispatch
+  workflow_dispatch
 
 jobs:
   Say-hello-inline-bash:
