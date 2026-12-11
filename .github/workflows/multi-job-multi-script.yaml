@@ -1,0 +1,17 @@
+---
+name: multi-job-multi-script
+
+on:
+  workflow-dispatch
+
+jobs:
+  Say-hello-inline-bash:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello World - bash"
+
+  Say-hello-inline-shell:
+    runs-on: ubuntu-latest
+    steps:
+      - run: print("Hello World - python")
+        shell: python
